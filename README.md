@@ -156,6 +156,6 @@ This project demonstrates an end-to-end machine learning workflow for liver dise
 
 The analysis highlights the importance of selecting appropriate machine learning techniques and evaluation metrics when working with medical datasets.
 
-## Author
+# Author
 
 Ayush Kumar
